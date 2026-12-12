@@ -202,7 +202,6 @@ DOMAIN-SUFFIX,mercadolibre.com.ar
 DOMAIN-SUFFIX,mercadolivre.com.br
 DOMAIN-SUFFIX,mi.com
 DOMAIN-SUFFIX,microsoft.com
-DOMAIN-SUFFIX,mozilla.org
 DOMAIN-SUFFIX,msn.com
 DOMAIN-SUFFIX,myway.com
 # N
